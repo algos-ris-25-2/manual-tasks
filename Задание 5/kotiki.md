@@ -46,13 +46,22 @@ gantt
     axisFormat %M
 
     section 1 конвейер
-    E       :e, 00:00, 3m
-    A       :a, after e, 4m
-    F       :f, after a, 10m
-    G       :g, after f, 14m
-    D       :d, after g, 8m
-    B       :b, after d, 6m
-    C       :c, after b, 5m
+    E       :e1, 00:00, 3m
+    A       :a1, after e1, 4m
+    F       :f1, after a1, 10m
+    G       :g1, after f1, 14m
+    D       :d1, after g1, 8m
+    B       :b1, after d1, 6m
+    C       :c1, after b1, 5m
+
+    section 2 конвейер
+    E       :e2, after e1, 3m
+    A       :a2, after e2 a1, 4m
+    F       :f2, after a2 f1, 10m
+    G       :g2, after f2 g1, 14m
+    D       :d2, after g2 d1, 8m
+    B       :b2, after d2 b1, 6m
+    C       :c2, after b2 c1, 5m
 ```
 
 Длительность полученного расписания равна: 
