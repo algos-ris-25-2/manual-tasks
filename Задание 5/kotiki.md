@@ -62,7 +62,7 @@ gantt
     D       :d2, after g2 d1, 8m
     B       :b2, after d2 b1, 6m
     C       :c2, after b2 c1, 5m
-    finish  :finish, after c2
+    finish  :finish, after c2, 1m
 ```
 
 Длительность полученного расписания равна: 
