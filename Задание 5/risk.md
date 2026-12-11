@@ -49,18 +49,7 @@ $C, E, H, F, A, I, D, G, B$
 На диаграмме буквой `П` показаны простои `Исполнителя 2`.
 
 ```mermaid
-
----
-displayMode: compact
-config:
-  theme: base
-  themeVariables:
-    doneTaskBkgColor: "#cbd5e1"
-    doneTaskBorderColor: "#64748b"
-  gantt:
-    leftPadding: 180
-    sectionFontSize: 14
----
+%%{init: {"theme":"base","gantt":{"displayMode":"compact","leftPadding":180,"sectionFontSize":14},"themeVariables":{"doneTaskBkgColor":"#cbd5e1","doneTaskBorderColor":"#64748b"}}}%%
 gantt
     dateFormat x
     axisFormat %-L
@@ -91,7 +80,6 @@ gantt
     D :d2, 54, 59
     G :g2, 59, 62
     B :b2, 62, 64
-
 ```
 
 Из диаграммы Ганта видно, что `Исполнитель 1` заканчивает работу в момент `60`, а `Исполнитель 2` завершает второй этап последнего задания `B` в момент `64`. Следовательно, общая продолжительность выполнения всех заданий составляет **`64`** единицы времени.
