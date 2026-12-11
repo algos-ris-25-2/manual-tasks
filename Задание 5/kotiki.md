@@ -43,7 +43,7 @@ E -> A -> F -> G -> D -> B -> C
 gantt
     title Диаграмма Ганта 
     dateFormat  HH:mm
-    axisFormat %M
+    axisFormat %H:%M
 
     section 1 конвейер
     E       :e1, 00:00, 3m
