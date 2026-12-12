@@ -187,7 +187,7 @@ $$
 $$
 
 $$
-\beginc{cases}
+\begin{cases}
 {x}_{1} = 0 \\
 {y}_{1} = -3
 \end{cases}
