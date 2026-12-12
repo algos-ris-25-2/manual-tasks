@@ -187,28 +187,28 @@ $$
 $$
 
 $$
-\begin{gather*}
+\beginc{ases}
 {x}_{1} = 0 \\
 {y}_{1} = -3
-\end{gather*}
+\end{cases}
 $$
 
 Подставим значения $x_1=0$ и $x_2=-3$:
 
 $$
-\begin{gather*}
+\begin{cases}
 {x}_{2} = 2\cdot0 - 2\cdot(-3) = 6 \\
 {y}_{2} = 2\cdot0 - 3\cdot(-3) = 9
-\end{gather*}
+\end{cases}
 $$
 
 Проведем вычисления по формулам:
 
 $$
-\begin{gather*}
+\begin{cases}
 x_2 = 2 + (-2)^2 = 6 \\
 y_2 = 1 - (-2)^3 = 9
-\end{gather*}
+\end{cases}
 $$
 
 Ответы совпали, формулы выведены верно.
